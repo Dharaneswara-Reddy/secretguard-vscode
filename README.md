@@ -1,3 +1,5 @@
+> **Archived.** This project is no longer maintained. It stays public because the VS Code Marketplace listing links here.
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Dharaneswara-Reddy/secretguard-vscode/main/images/icon.png" width="100" height="100" alt="SecretGuard Icon" />
